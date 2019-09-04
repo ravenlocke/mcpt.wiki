@@ -1,0 +1,1 @@
+This page details how to use the the `permutation_test` function.
